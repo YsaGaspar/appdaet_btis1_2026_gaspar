@@ -2,10 +2,12 @@
 name = "Alex"       # String tracking alphabetic values
 age = 19            # Integer tracking discrete values
 is_student = True   # Boolean tracking state / conditions
+favorite_food = "Sinigang"
 
 print("Name:", name)
 print("Age:", age)
 print("Student Status:", is_student)
+print("Favorite food:", favorite_food)
 
 
 #Appending new collection structures and calculations
